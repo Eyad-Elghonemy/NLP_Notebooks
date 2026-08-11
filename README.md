@@ -5,7 +5,7 @@
 # 📜 NLP Notebooks — AI Engineering Bootcamp
 **Personal notes and hands-on implementations from the NLP track of the AI Engineering Bootcamp.**
 
-[![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![NLTK](https://img.shields.io/badge/NLP-NLTK-154F3C)](https://www.nltk.org/)
 [![spaCy](https://img.shields.io/badge/NLP-spaCy-09A3D5?logo=spacy&logoColor=white)](https://spacy.io/)
 [![scikit--learn](https://img.shields.io/badge/ML-Scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
