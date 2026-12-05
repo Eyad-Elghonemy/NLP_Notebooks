@@ -172,7 +172,7 @@ Notes compiled while studying under **Mohammed Agoor's AI Engineering Bootcamp**
 
 ## License
 
-This repository is for educational purposes, documenting personal learning progress through the course.
+This repository is only for educational purposes, documenting personal learning progress through the course.
 
 ---
 
